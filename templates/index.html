@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    button{
+    
+        background-color:rgb(77, 179, 230);
+        color:white;
+        font-weight: bold;
+        font-size: 20px;
+        border-radius: 6px;
+        gap: 20px;
+
+    }
+    button:hover{
+        background-color:rgb(14, 235, 224);
+        transform: scale(1.03);
+    }
+    body{
+        font-size: 20px;
+        text-align: center;
+        background-color: rgb(191, 241, 247);
+        color:black;
+        font-weight: bold;
+    }
+    input{
+        font-size: 18px;
+        background-color: beige;
+    }
+</style>
+<body>
+    <h1> LOGIN / REGISTER </h1>
+    <br><br>
+    <form action="" method="POST">
+        {% csrf_token %}
+        <label for="">Username</label>
+        <input type="text" name="username">
+        <br><br>
+        <label for="">Password</label>
+        <input type="password" name="password">
+        <br><br>
+        <br><br>
+        <button> LOGIN</button>
+        <button>
+            <a href="{% url 'register' %}" style="text-decoration: none; color: white;">REGISTER</a>
+        </button>
+
+        
+    </form>
+</body>
+</html>
